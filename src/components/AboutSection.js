@@ -36,11 +36,11 @@ const AboutSection = () => {
                 {/* Label with separator */}
                 <div className="flex items-center gap-3">
                   <span className="h-px w-8 bg-white/20"></span>
-                  <span className="text-sm text-neutral-300 font-geist">About Builderllo</span>
+                  <span className="text-sm text-neutral-300 font-geist">About OwnaTrust Layer</span>
                 </div>
                 <h2 className="mt-2 text-2xl sm:text-3xl text-neutral-100 font-geist tracking-tight font-medium">Our Story</h2>
                 <p className="mt-3 text-sm sm:text-base leading-relaxed text-neutral-400 font-geist">
-                  Builderllo started to streamline how real estate capital is raised. By uniting vetted sponsors and accredited investors, we make funding faster, clearer, and more collaborative—without sacrificing diligence.
+                  OwnaTrust Layer started to streamline how real estate capital is raised. By uniting vetted sponsors and accredited investors, we make funding faster, clearer, and more collaborative—without sacrificing diligence.
                 </p>
                 <p className="mt-3 text-sm sm:text-base leading-relaxed text-neutral-400 font-geist">
                   From data rooms and NDAs to compliant investor onboarding, we equip teams with the tools to share, evaluate, and close great deals—end to end.
@@ -82,7 +82,7 @@ const AboutSection = () => {
 
               {/* Capital Desk section */}
               <div className="mt-8 pt-8 border-t border-white/10">
-                <h3 className="text-xl text-neutral-100 font-geist tracking-tight font-medium">Builderllo Capital Desk</h3>
+                <h3 className="text-xl text-neutral-100 font-geist tracking-tight font-medium">OwnaTrust Layer Capital Desk</h3>
                 <p className="mt-2 text-sm leading-relaxed text-neutral-400 font-geist">
                   Get white‑glove support: investor outreach, diligence checklists, SPV coordination, and closing workflows tailored to your raise.
                 </p>

@@ -16,7 +16,7 @@ const Footer = () => {
             <div className="space-y-4">
               {/* Custom SVG Logo */}
               <div className="flex items-center gap-2">
-                <svg width="92" height="36" viewBox="0 0 92 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Builderllo" className="text-white">
+                <svg width="92" height="36" viewBox="0 0 92 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="OwnaTrust Layer" className="text-white">
                   <path d="M18.8834 4.66666C17.4168 4.66666 16.2168 5.86666 16.2168 7.33332V11.56L18.8834 14.2267L21.5501 11.56V7.33332C21.5501 6.59999 21.2568 5.93332 20.7634 5.43999C20.2834 4.95999 19.6168 4.66666 18.8834 4.66666Z" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" stroke-linejoin="round"></path>
                   <path d="M16.2168 24.44V28.6666C16.2168 30.1333 17.4168 31.3333 18.8834 31.3333C20.3501 31.3333 21.5501 30.1333 21.5501 28.6666V24.44L18.8834 21.7733L16.2168 24.44Z" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" stroke-linejoin="round"></path>
                   <path d="M12.4434 15.3333H8.21675C6.75008 15.3333 5.55008 16.5333 5.55008 18C5.55008 19.4667 6.75008 20.6667 8.21675 20.6667H12.4434L15.1101 18L12.4434 15.3333Z" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" stroke-linejoin="round"></path>
@@ -27,7 +27,7 @@ const Footer = () => {
                 </svg>
               </div>
               <p className="text-sm text-neutral-400 leading-relaxed font-geist">
-                Builderllo connects vetted developers with accredited investors to fund real estate projects nationwide. Create a deal room, compare term sheets, and close with confidence.
+                OwnaTrust Layer connects vetted developers with accredited investors to fund real estate projects nationwide. Create a deal room, compare term sheets, and close with confidence.
               </p>
               {/* Tags */}
               <div className="flex gap-2">
@@ -113,9 +113,9 @@ const Footer = () => {
             <div className="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
               <div className="space-y-2">
                 <p className="text-[12px] leading-relaxed text-neutral-400 font-geist">
-                  Builderllo is a technology platform, not a broker‑dealer, investment adviser, or crowdfunding portal. No communication should be construed as an offer to sell or a solicitation of an offer to buy any security. All investments involve risk, including loss of principal.
+                  OwnaTrust Layer is a technology platform, not a broker‑dealer, investment adviser, or crowdfunding portal. No communication should be construed as an offer to sell or a solicitation of an offer to buy any security. All investments involve risk, including loss of principal.
                 </p>
-                <p className="text-[12px] text-neutral-500 font-geist">© <span id="year"></span> Builderllo. All rights reserved.</p>
+                <p className="text-[12px] text-neutral-500 font-geist">© <span id="year"></span> OwnaTrust Layer. All rights reserved.</p>
               </div>
               <div className="flex items-center gap-5">
                 <nav className="flex items-center gap-4 text-sm">

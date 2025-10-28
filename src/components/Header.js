@@ -13,7 +13,7 @@ const Header = () => {
       <header className="flex shadow-[0_8px_30px_rgba(0,0,0,0.35)] bg-white/5 border-white/10 border rounded-full pt-2 pr-4 pb-2 pl-4 backdrop-blur-md items-center justify-between">
         {/* Logo */}
         <div className="flex-shrink-0 flex items-center">
-          <span className="text-xl font-bold font-geist text-white">Builderllo</span>
+          <span className="text-xl font-bold font-geist text-white">OwnaTrust Layer</span>
         </div>
 
         {/* Desktop Navigation */}

@@ -10,7 +10,7 @@ export default function Home() {
   return (
     <div className="antialiased text-neutral-100">
       <Head>
-        <title>Builderllo — Fund Real Estate Projects</title>
+        <title>OwnaTrust Layer — Fund Real Estate Projects</title>
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         {/* Fonts are handled in _document.js */}
       </Head>

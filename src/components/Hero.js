@@ -33,7 +33,7 @@ const Hero = () => {
               </h1>
 
               <p className="mt-3 sm:mt-4 text-base sm:text-lg leading-relaxed text-neutral-400 font-geist">
-                Builderllo connects developers with accredited investors and institutions. Share your deal room, compare term sheets, and close with confidence.
+                OwnaTrust Layer connects developers with accredited investors and institutions. Share your deal room, compare term sheets, and close with confidence.
               </p>
             </div>
 
@@ -54,7 +54,7 @@ const Hero = () => {
                   <span className="font-geist">KYC/AML &amp; document verification</span>
                 </div>
                 <p className="leading-relaxed text-sm text-neutral-400 font-geist">
-                  Builderllo aligns vetted sponsors with qualified capital. Create a deal room, invite investors, negotiate terms, and track commitments—end to end.
+                  OwnaTrust Layer aligns vetted sponsors with qualified capital. Create a deal room, invite investors, negotiate terms, and track commitments—end to end.
                 </p>
               </div>
               {/* Stats Grid */}

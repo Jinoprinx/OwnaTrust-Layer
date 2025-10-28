@@ -13,10 +13,10 @@
    return (
      <>
        <Head>
-         <title>Builderllo — Fund Real Estate Projects</title>
+         <title>OwnaTrust Layer — Fund Real Estate Projects</title>
          <meta
            name="description"
-           content="Builderllo connects developers with accredited investors and institutions. Share your deal room, compare term sheets, and close with confidence."
+           content="OwnaTrust Layer connects developers with accredited investors and institutions. Share your deal room, compare term sheets, and close with confidence."
          />
          <meta name="viewport" content="width=device-width, initial-scale=1" />
          <link rel="icon" href="/favicon.ico" />
